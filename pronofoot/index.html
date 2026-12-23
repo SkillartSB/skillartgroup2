@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prono Foot · Rejoins le canal</title>
+<meta name="description" content="Rejoins le canal Telegram Prono Foot.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#140F2B">
+<script>
+window.NS_INTEGRE = /musical_ly|BytedanceWebview|TikTok|Instagram|FBAN|FBAV|FB_IAB|Snapchat|Twitter/i.test(navigator.userAgent || '') && !/[?&]ext=1/.test(location.search);
+</script>
+<style>
+@font-face { font-family: 'Clash'; src: url('ClashDisplay-Semibold.otf'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Satoshi'; src: url('Satoshi-Medium.otf'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Satoshi'; src: url('Satoshi-Bold.otf'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Satoshi'; src: url('Satoshi-Black.otf'); font-weight: 900; font-display: swap; }
+:root { --nuit: #140F2B; --violet: #6133E0; --violet-2: #7B52F0; --vert: #2BFF9E; --texte: #FFFFFF; --doux: rgba(255,255,255,.72); --trait: rgba(255,255,255,.12); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { min-height: 100svh; background: var(--nuit); color: var(--texte); font-family: 'Satoshi', -apple-system, system-ui, sans-serif; overflow-x: hidden; }
+/* fond : pelouse de stade en perspective, très discrète, sous un violet profond */
+.fond { position: fixed; inset: 0; z-index: -1; background:
+  linear-gradient(180deg, #2A1B6E 0%, #1A1240 38%, var(--nuit) 70%); }
+.fond::after { content: ''; position: absolute; left: -20%; right: -20%; bottom: -10%; height: 55%;
+  background: repeating-linear-gradient(90deg, rgba(43,255,158,.07) 0 70px, rgba(43,255,158,.03) 70px 140px);
+  transform: perspective(500px) rotateX(62deg); transform-origin: 50% 100%;
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 60%); mask-image: linear-gradient(180deg, transparent, #000 60%); }
+main { width: 100%; max-width: 460px; margin: 0 auto; padding: max(28px, env(safe-area-inset-top)) 20px max(28px, env(safe-area-inset-bottom)); display: flex; flex-direction: column; align-items: center; }
+.marque { display: flex; align-items: center; gap: 12px; }
+.marque img { width: 52px; height: 52px; border-radius: 14px; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
+.marque b { font-family: 'Clash'; font-weight: 600; font-size: 26px; letter-spacing: -.01em; }
+h1 { margin-top: 26px; text-align: center; font-family: 'Clash'; font-weight: 600; font-size: clamp(38px, 11vw, 50px); line-height: .98; letter-spacing: -.035em; word-spacing: .08em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--vert); }
+.sous { margin-top: 14px; text-align: center; font-size: 17px; line-height: 1.45; color: var(--doux); max-width: 34ch; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--vert); }
+h1 { margin-top: 8px; }
+main { min-height: 100svh; justify-content: center; }
+.canal { width: 100%; margin-top: 30px; background: #fff; color: var(--nuit); border-radius: 24px; padding: 22px 20px 20px; box-shadow: 0 20px 50px rgba(0,0,0,.4); text-align: center; }
+.canal .rond { width: 72px; height: 72px; margin: 0 auto; border-radius: 50%; background: linear-gradient(180deg, #37AEE2, #1E96C8); display: grid; place-items: center; box-shadow: 0 10px 24px rgba(30,150,200,.35); }
+.canal .rond svg { width: 38px; height: 38px; margin-left: -3px; }
+.canal h2 { margin-top: 14px; font-family: 'Clash'; font-weight: 600; font-size: 26px; letter-spacing: -.02em; line-height: 1.05; }
+.canal p { margin-top: 6px; font-size: 15px; color: #6B6680; line-height: 1.4; }
+.rejoindre { margin-top: 18px; display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; padding: 16px 20px; border-radius: 16px; background: #229ED9; color: #fff; text-decoration: none; font-weight: 900; font-size: 19px; box-shadow: 0 10px 24px rgba(34,158,217,.35); transition: transform .12s ease; -webkit-tap-highlight-color: transparent; }
+.rejoindre:active { transform: scale(.98); }
+.rejoindre:focus-visible { outline: 3px solid var(--vert); outline-offset: 3px; }
+.rejoindre svg { width: 22px; height: 22px; }
+.gratuit { margin-top: 12px; font-size: 13px; font-weight: 700; color: #0E9E66; }
+.contenu .logo { display: grid; place-items: center; background: linear-gradient(180deg, #37AEE2, #1E96C8); }
+.contenu .logo svg { width: 30px; height: 30px; margin-left: -2px; }
+@media (prefers-reduced-motion: no-preference) {
+  h1, .canal { animation: monte .55s cubic-bezier(.2,.8,.2,1) both; } .canal { animation-delay: .1s; }
+  @keyframes monte { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+}
+/* Écran « ouvre dans le navigateur » (façon Taap.it) : affiché d'emblée dans le
+   navigateur intégré de TikTok / Instagram / Facebook, où les stores ne s'ouvrent pas. */
+.aide { position: fixed; inset: 0; z-index: 20; background: #FBFAFF; color: var(--nuit); display: flex; flex-direction: column; justify-content: center; padding: 0 28px max(40px, env(safe-area-inset-bottom)); overflow: hidden; }
+.aide[hidden] { display: none; }
+.aide::before { content: ''; position: absolute; right: -90px; top: -90px; width: 240px; height: 240px; border-radius: 50%; background: radial-gradient(circle, rgba(97,51,224,.22) 0 45%, rgba(97,51,224,.08) 46% 70%, transparent 71%); }
+.chevrons { position: absolute; right: 26px; top: max(26px, env(safe-area-inset-top)); display: flex; flex-direction: column; align-items: center; }
+.chevrons i { display: block; width: 34px; height: 34px; border-left: 4px solid var(--violet); border-top: 4px solid var(--violet); border-radius: 3px; transform: rotate(45deg); opacity: .15; margin-bottom: -12px; }
+.contenu { position: relative; max-width: 420px; margin: 0 auto; width: 100%; }
+.contenu .logo { width: 56px; height: 56px; border-radius: 15px; box-shadow: 0 8px 20px rgba(97,51,224,.25); }
+.contenu h2 { margin-top: 22px; font-family: 'Clash'; font-weight: 600; font-size: 34px; line-height: 1.05; letter-spacing: -.03em; word-spacing: .08em; text-wrap: balance; }
+.contenu ol { list-style: none; margin-top: 30px; display: flex; flex-direction: column; gap: 20px; }
+.contenu li { display: flex; align-items: center; gap: 16px; }
+.contenu li span { flex: none; width: 46px; height: 46px; border-radius: 50%; border: 2.5px solid var(--nuit); display: grid; place-items: center; font-family: 'Clash'; font-weight: 600; font-size: 22px; }
+.contenu li p { font-size: 20px; font-weight: 500; line-height: 1.35; }
+.contenu .points { letter-spacing: 2px; font-weight: 900; }
+.contenu .vertt { color: #0E9E66; font-weight: 900; }
+@media (prefers-reduced-motion: no-preference) {
+  .chevrons { animation: monte2 1.2s ease-in-out infinite; }
+  .chevrons i { animation: pousse 1.2s ease-in-out infinite; }
+  .chevrons i:nth-child(1) { animation-delay: .4s; } .chevrons i:nth-child(2) { animation-delay: .2s; } .chevrons i:nth-child(3) { animation-delay: 0s; }
+  @keyframes pousse { 0%, 100% { opacity: .15; } 40% { opacity: 1; } }
+  @keyframes monte2 { 0%, 100% { transform: translateY(8px); } 50% { transform: translateY(-6px); } }
+}
+@media (prefers-reduced-motion: reduce) { .chevrons i { opacity: .7; } }
+footer { margin-top: 26px; text-align: center; font-size: 12px; color: rgba(255,255,255,.45); line-height: 1.6; }
+footer a { color: inherit; }
+@media (prefers-reduced-motion: no-preference) {
+  .marque, h1, .sous, .boutons, .atouts, .tel { animation: monte .55s cubic-bezier(.2,.8,.2,1) both; }
+  h1 { animation-delay: .05s; } .sous { animation-delay: .1s; } .boutons { animation-delay: .15s; } .atouts { animation-delay: .2s; } .tel { animation-delay: .25s; }
+  @keyframes monte { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+}
+</style>
+</head>
+<body>
+<div class="fond" aria-hidden="true"></div>
+<main>
+  <h1>Prono <em>Foot</em></h1>
+  <section class="canal" aria-label="Canal Telegram">
+    <div class="rond"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M9.8 15.6 9.4 20c.6 0 .9-.3 1.2-.6l2.9-2.7 6 4.4c1.1.6 1.9.3 2.2-1L23.6 4.6c.4-1.6-.6-2.3-1.7-1.9L1.6 10.5c-1.5.6-1.5 1.5-.3 1.9l5.2 1.6L18.6 6.4c.6-.4 1.1-.2.7.2z"/></svg></div>
+    <h2>Le canal Telegram</h2>
+    <p>Rejoins le canal Prono Foot sur Telegram.</p>
+    <a class="rejoindre" id="rejoindre" href="https://t.me/+dlXK7BMKmZM4ZWZk"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M9.8 15.6 9.4 20c.6 0 .9-.3 1.2-.6l2.9-2.7 6 4.4c1.1.6 1.9.3 2.2-1L23.6 4.6c.4-1.6-.6-2.3-1.7-1.9L1.6 10.5c-1.5.6-1.5 1.5-.3 1.9l5.2 1.6L18.6 6.4c.6-.4 1.1-.2.7.2z"/></svg>Rejoindre le canal</a>
+    <div class="gratuit">100 % gratuit</div>
+  </section>
+</main>
+<div class="aide" id="aide" hidden role="dialog" aria-label="Ouvrir dans le navigateur">
+  <div class="chevrons" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="contenu">
+    <div class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M9.8 15.6 9.4 20c.6 0 .9-.3 1.2-.6l2.9-2.7 6 4.4c1.1.6 1.9.3 2.2-1L23.6 4.6c.4-1.6-.6-2.3-1.7-1.9L1.6 10.5c-1.5.6-1.5 1.5-.3 1.9l5.2 1.6L18.6 6.4c.6-.4 1.1-.2.7.2z"/></svg></div>
+    <h2>Pour rejoindre mon canal, deux étapes&nbsp;:</h2>
+    <ol>
+      <li><span>1</span><p>Touche <b class="points">•••</b> en haut à droite</p></li>
+      <li><span>2</span><p>Puis <b class="vertt">« Ouvrir dans le navigateur »</b></p></li>
+    </ol>
+  </div>
+</div>
+<script>
+(function () {
+  if (!window.NS_INTEGRE) return;
+  var ua = navigator.userAgent || '', ios = /iPhone|iPad|iPod/i.test(ua), android = /Android/i.test(ua);
+  function dehors(url) {
+    if (ios) return 'x-safari-' + url;
+    if (android) return 'intent://' + url.replace(/^https:\/\//, '') + '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(url) + ';end';
+    return url;
+  }
+  document.getElementById('aide').hidden = false;
+  setTimeout(function () {
+    var f = document.createElement('iframe');
+    f.style.display = 'none';
+    f.src = dehors(location.origin + location.pathname + '?ext=1');
+    document.body.appendChild(f);
+  }, 400);
+})();
+</script>
+</body>
+</html>
